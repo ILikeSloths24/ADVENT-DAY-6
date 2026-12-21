@@ -10,7 +10,7 @@ I will put it on my Christmas tree :D
 I will get this made with my advent hardware grant!
 
 PARTS: (the rest were out of stock.)
-https://www.aliexpress.com/w/wholesale-10nf-ceramic-disc-capacitor.html - $6.88
+T93YA503KT20 - $6.88
 R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
 NE555P - $0.49
 CD40175BE - $3.72
@@ -22,3 +22,5 @@ C_Disc_D7.5mm_W2.5mm_P5.00mm
 Total price: no idea 
 
 I FORGOT TO LAPSE ABOUT HALF OF MY WORK :(:(:(
+
+taran said i didnt have to do all the prices cause it had been like 8 hours :( https://user-cdn.hackclub-assets.com/01a296fb-0eb3-72a1-a645-3af207f52b0f/Screenshot%202026-12-21%20180008.png
