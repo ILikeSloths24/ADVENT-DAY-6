@@ -1,5 +1,5 @@
 # ADVENT-DAY-6
-My repo for day 6 of ADVENT! - Christmas ornament 
+My repo for day 6 of ADVENT! - Christmas ornament !!!you have to click code to view this properly!!!
 
 3d render = https://user-cdn.hackclub-assets.com/01a295e0-6369-7f8b-b258-5b422cca8c5e/Screenshot%202026-12-21%20125352.png
 PCB = https://user-cdn.hackclub-assets.com/01a295df-ee0b-71e8-be19-d0adfeac30fc/Screenshot%202026-12-21%20125326.png
